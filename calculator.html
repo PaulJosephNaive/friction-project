@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calculator.css">
+</head>
+
+<body>
+    <div class="topnav">
+        <a class="active" href="index.html">Home</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="practice.html">Practice</a>
+        <a href="resources.html">Resources</a>
+        <a href="insights.html">Insights</a>
+    </div>
+
+    <h1>Friction vs Gravity Calculator</h1>
+    <br></br>
+    <div id = "firstBox">
+    <p>A reoccuring theme in AP Exams regarding Unit 2 involves the interaction between the force of friction, and
+        gravity. This calculator shows one representation
+        of this scenario. You can experiment by inputting the values for <strong>mass (m), angle of the inclined plane,
+            (&theta;), constant of gravity (g), and the coefficient of
+            static friction (&mu;<sub>s</sub>) </strong> to check whether the object with a certain mass will slide down
+        a slope. It is <strong><em>highly</strong></em> recommended to
+        follow the guiding questions at the bottom of this page to fully conceptualize the concept.
+    </p>
+    </div>
+    <br></br>
+    <br></br>
+    <img src="CalcDiagram.png" alt="Photo of Calc Diagram" id="Diagram">
+    <br></br>
+    <br></br>
+    <div id = "inputBox">
+    <form>
+            <label for="mass">Enter mass (in kg): </label>
+            <input type="text" id="mass" name="mass"></input>
+            <br>
+
+
+            <label for="theta">Enter &theta; (0-90) degrees: </label>
+            <input type="text" id="theta" name="theta" max="90"></input>
+            <br>
+
+            <label for="gravity">Enter acceleration due to gravity (m/s^2): </label>
+            <input type="text" id="gravity" name="gravity"></input>
+            <br>
+
+            <label for="friction">Enter &mu;<sub>s</sub>: </label>
+            <input type="text" id="friction" name="gravity"></input>
+            <br>
+
+            <input type="button" id="checkButton" value="Check Status"></input>
+            <input type="button" id="explanation" value="Explanation"></input>
+    </form>
+    </div>
+    <div id="Answer">
+    </div>
+<br>
+<br>
+    <div id="Guide">
+    <h3>During the Experiment:</h3>
+    <ol>
+        <li>Test out different numbers by plugging them in the equation.</li>
+        <li>Notice how plugging different numbers in certain boxes (no matter how big they are) don't change the status. Identify those.</li>
+        <li>Create a hypothesis for why this may have happened</li>
+    </ol>
+    <br>
+    <h3>After the Experiment:</h3>
+    <ol>
+        <li>Looking at the free body diagram above, determine the forces acting in the <strong>horizontal direction.</strong></li>
+        <li>One of those forces is static friction. Set up an inequality to show what the opposite force have to equal or be less than in order for the object not to move.</li>
+        <li>Simplify that inequality you just made.</li>
+        <li>Use that simplified inequality to support or build upon your hypothesis from the third bullet point above.</li>
+    </ol>
+    <h3>After Experiment answers: <strong>(Only open this if you've finished or are completely stuck)</strong></h3>
+    <br>
+    <input type="button" id="answers2" value="Reveal Answers"></input>
+    </div>
+</body>
+
+</html>

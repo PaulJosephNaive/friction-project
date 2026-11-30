@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friction Practice</title>
+    <link rel="stylesheet" href="practice.css">
+</head>
+
+<body>
+    <div class="topnav">
+        <a class="active" href="index.html">Home</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="practice.html">Practice</a>
+        <a href="resources.html">Resources</a>
+        <a href="insights.html">Insights</a>
+    </div>
+    <!--Title and Description of the Practice Page-->
+    <section>
+        <h1>Practice Problems</h1>
+        <div id="firstBox">
+            <p>After learning about the topic, and experimenting with the calculator, <strong>it's now time to check
+                    your knowledge.</strong> For the 10 questions here,
+                you will notice a place to put the time (in seconds) it took you to solve the problem. This will be
+                crucial for the <strong>insights page</strong> so we can give you
+                personalized feedback. When you submit an answer, and are not satisfied with your performance in one
+                question, please, do not change your answer or lower your time, so
+                our feedback can be as accurate as possible. </p>
+            <br>
+            <p><strong>IMPORTANT: Approximate gravity to 10m/s^2</strong></p>
+        </div>
+    </section>
+
+    <!--Collection of Easy questions (3) all multiple choice-->
+    <section id="EasySection">
+        <div id="Easy">
+            <h3>Easy Questions:</h3>
+            <p>*Expect these questions to be significantly easier than AP Physics 1 MCQs</p>
+            <br>
+            <br>
+            <form>
+                <fieldset>
+                    <legend>Question 1: A 10kg block on a rough horizontal surface is sitting at rest when an ideal
+                        string starts pulling along the side. If the coefficient of
+                        static friction is 0.43, what is the minimum force in Newtons, should the rope pull?</legend>
+                    <input type="radio" id="answer1A" name="question1" value="answer1A">
+                    <label for="answer1A">0.44N</label>
+                    <br></br>
+                    <input type="radio" id="answer1B" name="question1" value="answer1B">
+                    <label for="answer1B">4.3N</label>
+                    <br></br>
+                    <input type="radio" id="answer1C" name="question1" value="answer1C">
+                    <label for="answer1C">4.4N</label>
+                    <br></br>
+                    <!--Correct-->
+                    <input type="radio" id="answer1D" name="question1" value="answer1D">
+                    <label for="answer1D">44N</label>
+                    <br></br>
+                    <button>Check Answer</button>
+                    <br>
+                    <label for="answer1Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer1Speed" name="answer1Speed">
+                    </legend>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 2: In scenario A, a flat stretch ball with a surface area of 25sqm slides down a
+                        rough ramp. In scenario B, the same
+                        stretch ball is stretched to have a surface area of 50sqm and slides down the ramp. What would
+                        be the change in kinetic friction?
+                    </legend>
+                    <input type="radio" id="answer2A" name="question2" value="answer2A">
+                    <label for="answer2A">It stays the same because surface area does not affect the force of friction
+                        at all.</label>
+                    <br></br>
+                    <input type="radio" id="answer2B" name="question2" value="answer2B">
+                    <label for="answer2B">It doubles because the surface area doubled.</label>
+                    <br></br>
+                    <input type="radio" id="answer2C" name="question2" value="answer2C">
+                    <label for="answer2C">It gets squared because the surface area doubled.</label>
+                    <br></br>
+                    <!--Correct-->
+                    <input type="radio" id="answer2D" name="question2" value="answer2D">
+                    <label for="answer2D">It stays the same because although surface area doubled, density
+                        halfed.</label>
+                    <br></br>
+                    <button>Check Answer</button>
+                    <br>
+                    <label for="answer2Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer2Speed" name="answer2Speed">
+                    </legend>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Question 3: Consider a block sliding down an inclined surface. What direction is the force
+                        of friction applied from the book to the floor.
+                    </legend>
+                    <img class="questionDiagrams" src="3Diagram.png" alt="Photo of a block sliding down southeast">
+                    <br>
+                    <input type="radio" id="answer3A" name="question3" value="answer3A">
+                    <label for="answer3A"><img class="Three" src="3A.png" alt="Arrow pointing North"></label>
+                    <br></br>
+                    <!--Correct-->
+                    <input type="radio" id="answer3B" name="question3" value="answer3B">
+                    <label for="answer3B"><img class="Three" src="3B.png" alt="Arrow pointing East"></label>
+                    <br></br>
+                    <input type="radio" id="answer3C" name="question3" value="answer3C">
+                    <label for="answer3C"><img class="Three" src="3C.png" alt="Arrow pointing West"></label>
+                    <br></br>
+                    <input type="radio" id="answer3D" name="question3" value="answer3D">
+                    <label for="answer3D">The inclined surface does not apply a friction force on the book</label>
+                    <br></br>
+                    <button>Check Answer</button>
+                    <br>
+                    <label for="answer3Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer3Speed" name="answer3Speed">
+                    </legend>
+                </fieldset>
+            </form>
+        </div>
+    </section>
+
+    <!--Medium Questions-->
+    <section>
+        <div id="medium">
+            <h3>Medium Questions:</h3>
+            <p>Expect these questions to be slightly easier or around the caliber of AP Physics
+                Questions. For increased difficulty, most questions will be <strong>free response</strong>.
+            </p>
+            <br>
+            <p>It is highly encouraged to have a copy of your <strong><a
+                        href="https://apcentral.collegeboard.org/media/pdf/ap-physics-1-equations-sheet.pdf"> AP Physics
+                        reference sheet</a></strong>, as questions
+                may use foundational formulas you have learnt before (e.g Newton's Second Law, kinematics, etc...)
+            </p>
+            <br><br>
+            <h5>Questions 4-7 refer to the following photo </h5>
+            <img class="questionDiagrams" src="Medium1.png"
+                alt="Photo of a block sliding down an 40 degree incline thats 2m long">
+            <form>
+                <fieldset>
+                    <legend>Question 4: In Scenario A, the block is 3kg, and &mu;<sub>k</sub> is 0.2. Determine the acceleration
+                        (round to <strong>3 significant figures</strong>)</legend>
+                    <br>
+                    <label for="question4">Enter Acceleration:</label>
+                    <input type="text" id="question4" name="question4"></input>
+                    <br>
+                    <label for="answer4Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer4Speed" name="answer4Speed">
+                    <br>
+                    <button>Check Answer</button>
+                </fieldset>
+                <fieldset>
+                    <legend>Question 5: Using Question 4, calculate the speed of the block at the bottom of the
+                        incline</strong>)</legend>
+                    <br>
+                    <label for="question5">Enter Speed:</label>
+                    <input type="text" id="question5" name="question5"></input>
+                    <br>
+                    <label for="answer5Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer5Speed" name="answer5Speed">
+                    <br>
+                    <button>Check Answer</button>
+                </fieldset>
+                <fieldset>
+                    <legend>Question 6: In Scenario B, the mass triples, but everything else stays the same. Calculate
+                        the acceleration.(round to <strong>3 significant figures</strong>)</legend>
+                    <br>
+                    <label for="question6">Enter Acceleration:</label>
+                    <input type="text" id="question6" name="question6"></input>
+                    <br>
+                    <label for="answer6Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer6Speed" name="answer6Speed">
+                    <br>
+                    <button>Check Answer</button>  
+                </fieldset>
+                <fieldset>
+                    <legend>Question 7: In Scenario C, everything else stays the same as <strong>Scenario A</strong>,
+                        but the ramp is twice as long. What is the ratio of the speed from Scenario A and Scenario B.
+                    </legend>
+                    <input type="radio" id="answer7A" name="question7" value="answer7A">
+                    <label for="answer7A">1:1</label>
+                    <br></br>
+                    <input type="radio" id="answer7B" name="question7" value="answer7B">
+                    <label for="answer7B">1:1.41</label>
+                    <br></br>
+                    <input type="radio" id="answer7C" name="question7" value="answer7C">
+                    <label for="answer7C">1:2</label>
+                    <br></br>
+                    <!--Correct-->
+                    <input type="radio" id="answer7D" name="question7" value="answer7D">
+                    <label for="answer7D">1:4</label>
+                    <br></br>
+                    <button>Check Answer</button>
+                    <br>
+                    <label for="answer7Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer7Speed" name="answer7Speed">
+                    
+                </fieldset>
+                <br><br>
+                <h5>Questions 8-9 refer to the following diagram below</h5>
+                <img class="questionDiagrams" src="Medium2.png"
+                alt="Photo of a 25kg sled being pulled with a force of 40N at an angle of 30 degrees">
+                <h5>In the winter olympics, a sledder starts of his run by pulling a 25kg sled with a force of 40N at a 
+                    30 degree angle. Answer the following questions: </h5>
+                <fieldset>
+                <legend>Question 8: If the coefficient of kinetic friction is 0.15, how fast is the sled accelerating at this instant. (round to <strong>3 significant figures</strong>)</legend>
+                    <br>
+                    <label for="question8">Enter Acceleration:</label>
+                    <input type="text" id="question8" name="question8"></input>
+                    <br>
+                    <label for="answer9Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer8Speed" name="answer8Speed">
+                    <br>
+                    <button>Check Answer</button>  
+                    </fieldset>
+
+                <fieldset>
+                <legend>Question 9: What would be the minimum coefficient of static friction needed for the sled not to accelerate at this instant. (round to <strong>3 significant figures</strong>)</legend>
+                    <br>
+                    <label for="question9">Enter &mu;<sub>s</sub>:</label>
+                    <input type="text" id="question9" name="question9"></input>
+                    <br>
+                    <label for="answer9Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer9Speed" name="answer9Speed">
+                    <br>
+                    <button>Check Answer</button>  
+                    </fieldset>
+            </form>
+        </div>
+    </section>
+
+    <!--Challenging Questions-->
+    <section>
+        <div id="hard">
+        <h3>Hard Questions:</h3>
+            <p>Expect these questions to be at the caliber of AP Physics or slightly harder
+                Questions. For increased difficulty, all questions will be <strong>free response</strong>.
+            </p>
+            <h5>Questions 10-11 refer to the following photo </h5>
+            <img class="questionDiagrams" src="Hard1.png" alt="A couch with a cushion being pulled by a force on a rough wooden floor">
+            <h5>Visualize a mover about to pull a 150kg couch with a 1kg cushion on it. The coefficient
+                of kinetic friction between the couch and the floor is 0.5. A horizontal force acts on the couch. </h5>
+
+            <br>
+            <fieldset>
+                <legend>Question 10: Calculate the magnitude of the applied force needed to maintain an acceleration of 0.5 m / s^2</legend>
+                    <br>
+                    <label for="question10">Enter force in Newtons rounded to 3 significant figures:<sub>s</sub>:</label>
+                    <input type="text" id="question10" name="question10"></input>
+                    <br>
+                    <label for="answer10Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer10Speed" name="answer10Speed">
+                    <br>
+                    <button>Check Answer</button>  
+                    </fieldset>
+
+             <fieldset>
+                <legend>Question 11: Calculate the minimum coefficient of static friction needed to prevent the 3kg from slipping.</legend>
+                    <br>
+                    <label for="question11">Enter coefficient of static friction:</label>
+                    <input type="text" id="question11" name="question11"></input>
+                    <br>
+                    <label for="answer11Speed">Enter time in seconds:</label>
+                    <input type="text" id="answer11Speed" name="answer11Speed">
+                    <br>
+                    <button>Check Answer</button>  
+                    </fieldset>
+        </div>
+    </section>
+</body>
+
+</html>

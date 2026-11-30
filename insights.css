@@ -1,0 +1,66 @@
+body{
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+}
+
+*{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h1{
+    text-align: center;
+}
+
+h3{
+    text-align: center;
+}
+
+
+/* Everything is shifted to the left and all the links are lined up side by side. THe font size is 17px
+*/
+.topnav a{
+    float: left;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 14px;
+}
+
+/* If hovered, changes in color happends
+*/
+.topnav a:hover{
+    background-color: rgb(37, 51, 77);
+    color: white;
+}
+
+/* If clicked, these changes happen
+*/
+.topnav a:active{
+    background-color:  rgb(103, 207, 233);
+    color: black;
+}
+
+.topnav{
+    overflow: hidden;
+    background-color:rgb(18, 34, 63);
+}
+
+#firstBox{
+    background-color: rgb(245, 245, 245);
+    padding: 15px;
+    max-width: 1000px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 5px solid  rgb(103, 207, 233);
+    border-radius: 10px;
+}
+
+
+/*This makes it so that the button will be centered within the box*/
+button{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
