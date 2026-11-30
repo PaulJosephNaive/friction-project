@@ -49,3 +49,36 @@ h1{
     background-color: rgb(58, 182, 213);
     color: black;
 }
+
+#revealAnswer1{
+    background-color: rgb(116, 166, 204);
+    padding: 15px;
+    max-width: 1000px;
+    display: block;
+    margin-bottom:20px;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 5px solid  rgb(0, 0, 0);
+    border-radius: 10px;
+    text-align: center;
+}
+
+#revealAnswer2{
+    background-color: rgb(116, 166, 204);
+    padding: 15px;
+    max-width: 1000px;
+    display: block;
+    margin-bottom:20px;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 5px solid  rgb(0, 0, 0);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.answerButton{
+    width: 100px;
+    padding: 5px;
+}

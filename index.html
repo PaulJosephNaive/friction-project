@@ -1,6 +1,6 @@
+<!--HTML Boilerplate sets the initial metadata-->
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -90,7 +90,8 @@
     <input type="radio" id="answer1D" name="question1" value="answer1D">
     <label for="answer1D">Static friction cannot act horizontally while kinetic can in the form of air resistance.</label>
     <br></br>
-    <button>Check Answer</button>
+    <input class="answerButton" type="button" onclick="answer1()" value="Check Answer">
+    <div id="revealAnswer1"></div>
     </fieldset>
 
 
@@ -109,9 +110,13 @@
     <input type="radio" id="answer2D" name="question2" value="answer2D">
     <label for="answer2D">Both A and C</label>
     <br></br>
-    <button>Check Answer</button>
+    <input class="answerButton" type="button" onclick="answer2()" value="Check Answer"></button>
+    <div id="revealAnswer2"></div>
     </fieldset>
     </form>
+
+    <!--Linking of the HTML file to the javascript code with the fileName of index.js-->
+    <script src="index.js"></script>
 </body>
 
 </html>
