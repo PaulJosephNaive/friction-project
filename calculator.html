@@ -49,15 +49,16 @@
             <br>
 
             <label for="friction">Enter &mu;<sub>s</sub>: </label>
-            <input type="text" id="friction" name="gravity"></input>
+            <input type="text" id="friction" name="friction"></input>
             <br>
 
-            <input type="button" id="checkButton" value="Check Status"></input>
+            <input type="button" id="checkButton" value="Check Status" onclick="checkStatus()"></input>
+            <div id="Answer">
+            </div>
             <input type="button" id="explanation" value="Explanation"></input>
     </form>
     </div>
-    <div id="Answer">
-    </div>
+
 <br>
 <br>
     <div id="Guide">
@@ -78,6 +79,7 @@
     <h3>After Experiment answers: <strong>(Only open this if you've finished or are completely stuck)</strong></h3>
     <br>
     <input type="button" id="answers2" value="Reveal Answers"></input>
+    <script src="calculator.js"></script>
     </div>
 </body>
 
