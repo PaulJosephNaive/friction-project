@@ -40,7 +40,7 @@ function answer2(){
 }
 
 /* This is something I learnt online where, because some lines in my css override
-the .hidden function, I put some CSS here.
+the .hidden function, revealAnswer1.style.display = "none" hides the element.
 */
 window.onload = function (){
 const revealAnswer1 = document.getElementById("revealAnswer1")

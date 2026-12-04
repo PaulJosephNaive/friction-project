@@ -45,22 +45,3 @@ h3{
     overflow: hidden;
     background-color:rgb(18, 34, 63);
 }
-
-#firstBox{
-    background-color: rgb(245, 245, 245);
-    padding: 15px;
-    max-width: 1000px;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    border: 5px solid  rgb(103, 207, 233);
-    border-radius: 10px;
-}
-
-
-/*This makes it so that the button will be centered within the box*/
-button{
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-}
