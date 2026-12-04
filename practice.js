@@ -119,3 +119,148 @@ function answer3(){
 }
 
 
+function answer4(){
+    let attempt4 = parseFloat(document.getElementById("question4").value);
+    console.log(attempt4);
+    if (attempt4 === 4.90){
+    revealAnswer4.style.display = "";
+    revealAnswer4.style.backgroundColor = 'rgb(172,225,175)';
+    document.getElementById("revealAnswer4").textContent="Excellent!"
+    button4.style.display = "none";
+    }
+    else{
+    revealAnswer4.style.display = "";
+    revealAnswer4.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer4").textContent="Incorrect"   
+    button4.style.display = "none";
+    }
+}
+
+function answer5(){
+    let attempt5 = parseFloat(document.getElementById("question5").value);
+    if (attempt5 === 4.43){
+    revealAnswer5.style.display = "";
+    revealAnswer5.style.backgroundColor = 'rgb(172,225,175)';
+    document.getElementById("revealAnswer5").textContent="Excellent!"
+    button5.style.display = "none";
+    }
+    else{
+    revealAnswer5.style.display = "";
+    revealAnswer5.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer5").textContent="Incorrect"   
+    button5.style.display = "none";
+    }
+}
+
+function answer6(){
+    let attempt6 = parseFloat(document.getElementById("question6").value);
+    if (attempt6 === 4.90){
+    revealAnswer6.style.display = "";
+    revealAnswer6.style.backgroundColor = 'rgb(172,225,175)';
+    document.getElementById("revealAnswer6").textContent="Excellent!"
+    button6.style.display = "none";
+    }
+    else{
+    revealAnswer6.style.display = "";
+    revealAnswer6.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer6").textContent="Incorrect"   
+    button6.style.display = "none";
+    }
+}
+
+function answer7(){
+ if(document.getElementById("answer7A").checked){
+    revealAnswer7.style.display = "";
+    revealAnswer7.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer7").textContent="Incorrect" 
+    button7.style.display = "none";
+    }
+    else if(document.getElementById("answer7B").checked){
+    revealAnswer7.style.display = "";
+    revealAnswer7.style.backgroundColor = 'rgb(172,225,175)';
+    document.getElementById("revealAnswer7").textContent="Correct!"
+    button7.style.display = "none";
+    }
+    else if(document.getElementById("answer7C").checked){
+    revealAnswer7.style.display = "";
+    revealAnswer7.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer7").textContent="Incorrect"   
+    button7.style.display = "none";
+    }
+    else if(document.getElementById("answer7D").checked){
+    revealAnswer7.style.display = "";
+    revealAnswer7.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer7").textContent="Incorrect"   
+    button7.style.display = "none";
+    }
+}
+
+function answer8(){
+    let attempt8 = parseFloat(document.getElementById("question8").value);
+    if (attempt8 === 0.00564){
+    revealAnswer8.style.display = "";
+    revealAnswer8.style.backgroundColor = 'rgb(172,225,175)';
+    document.getElementById("revealAnswer8").textContent="Incredible!"
+    button8.style.display = "none";
+    }
+    else{
+    revealAnswer8.style.display = "";
+    revealAnswer8.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer8").textContent="Incorrect"   
+    button8.style.display = "none";
+    }
+}
+
+function answer9(){
+    let attempt9 = parseFloat(document.getElementById("question9").value);
+    if (attempt9 === 0.151){
+    revealAnswer9.style.display = "";
+    revealAnswer9.style.backgroundColor = 'rgb(172,225,175)';
+    document.getElementById("revealAnswer9").textContent="Incredible!"
+    button9.style.display = "none";
+    }
+    else{
+    revealAnswer9.style.display = "";
+    revealAnswer9.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer9").textContent="Incorrect"   
+    button9.style.display = "none";
+    }
+
+
+}
+
+function answer10(){
+    let attempt10 = parseFloat(document.getElementById("question10").value);
+    if (attempt10 === 831){
+    revealAnswer10.style.display = "";
+    revealAnswer10.style.backgroundColor = 'rgb(172,225,175)';
+    document.getElementById("revealAnswer10").textContent="Incredible!"
+    button10.style.display = "none";
+    }
+    else{
+    revealAnswer10.style.display = "";
+    revealAnswer10.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer10").textContent="Incorrect"   
+    button10.style.display = "none";
+    }
+
+
+}
+
+function answer11(){
+    let attempt11 = parseFloat(document.getElementById("question11").value);
+    if (attempt11 === 0.05){
+    revealAnswer11.style.display = "";
+    revealAnswer11.style.backgroundColor = 'rgb(172,225,175)';
+    document.getElementById("revealAnswer11").textContent="Incredible!"
+    button11.style.display = "none";
+    }
+    else{
+    revealAnswer11.style.display = "";
+    revealAnswer11.style.backgroundColor = 'rgb(244,113,116)';
+    document.getElementById("revealAnswer11").textContent="Incorrect" 
+    button11.style.display = "none";
+    }
+
+
+}
