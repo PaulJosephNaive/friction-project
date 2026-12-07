@@ -52,9 +52,10 @@
             <br>
 
             <input type="button" id="checkButton" value="Check Status" onclick="checkStatus()"></input>
-            <div id="Answer">
-            </div>
+        
+            <!--
             <input type="button" id="explanation" value="Explanation"></input>
+            -->
     </form>
     </div>
 
@@ -71,13 +72,31 @@
     <h3>After the Experiment:</h3>
     <ol>
         <li>Looking at the free body diagram above, determine the forces acting in the <strong>horizontal direction.</strong></li>
-        <li>One of those forces is static friction. Set up an inequality to show what the opposite force have to equal or be less than in order for the object not to move.</li>
+        <li>One of those forces is static friction. Set up an inequality to show what the opposite force has to equal or be less than in order for the object not to move.</li>
         <li>Simplify that inequality you just made.</li>
         <li>Use that simplified inequality to support or build upon your hypothesis from the third bullet point above.</li>
     </ol>
     <h3>After Experiment answers: <strong>(Only open this if you've finished or are completely stuck)</strong></h3>
     <br>
-    <input type="button" id="answers2" value="Reveal Answers"></input>
+    <input onclick = "answerReveal()" type="button" id="answers2" value="Reveal/Hide Answers" ></input>
+    <div id="Answer">
+                <ul>
+                <li>mgsin&theta;, and F<sub>s</sub> act in the horizontal direction. </li>    
+                <li>mgsin&theta; &leq; F<sub>s</sub> </li>  
+                <li>Example Response:
+                    <ol>
+                    <li>mgsin&theta; &leq; mgcos&theta; &mu;<sub>s</sub></li>
+                    <li>sin&theta; &leq; cos&theta; &mu;<sub>s</sub></li>
+                    <li>tan&theta; &leq; &mu;<sub>s</sub></li>
+                    </ol>
+                </li>
+                <li>Example response: The reason why changing mass, the coefficient, gravity, do not make a difference
+                    in the calculation if it will fall or not is because the equation used is independent of those 
+                    variables. The equation (tan&theta; &leq; &mu;<sub>s</sub>) only uses the angle and the coefficient of
+                    static friction. 
+                </li>
+                </ul>
+            </div>
     <script src="calculator.js"></script>
     </div>
 </body>

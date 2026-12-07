@@ -288,16 +288,24 @@
         </section>
 
         <br>
-         <h2>Personal Insights</h2>
+
+    <!--Section that introduces user to the Insights Generating page-->
      <section>
+        <h2>Personal Insights</h2>
         <div class="firstBox">
             <p>After completing all the questions, this insights section will give feedback according to your performance from the practice questions. <strong>Please make sure
                 that you have completed and filled out every text box before utilizing this.
             </strong> Pressing the generate report button will comment on your strengths, the question types you are most experienced with, and specific 
         ways you can improve on.</p>
             <br>
-            <button>Generate Report</button>
+            <input class="button" type = "button" onclick = "report()" value ="Generate Report"></input>
+            
         </div>
+    </section>
+   <br></br>
+    <!--Section for the Insights page, Will originally be hidden.-->
+    <section>
+    <div id="insights" class="firstBox"></div>
     </section>
 
     <script src="practice.js"></script>

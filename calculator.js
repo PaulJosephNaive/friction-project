@@ -1,3 +1,10 @@
+const answer = document.getElementById("Answer");
+let answerStatus = 1;
+
+window.onload = function (){
+answer.style.display = "none";
+}
+
 function checkStatus(){
 //Float will work for no integers
 let mass = parseFloat(document.getElementById("mass").value);
@@ -40,8 +47,17 @@ else
 
 }
 
-window.onload = function (){
-const answer = document.getElementById("Answer");
-answer.style.display = "none";
+function answerReveal(){
+if (answerStatus === 1){
+answer.style.display = ""; 
+answerStatus = 0;     
 }
+
+else{
+answer.style.display = "none";   
+answerStatus = 1;
+}
+}
+
+
 
