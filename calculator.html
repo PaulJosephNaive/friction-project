@@ -8,13 +8,16 @@
 </head>
 
 <body>
+    <!--Section for navigation bar which uses anchor elements to reach certain parts of the website-->
     <div class="topnav">
-        <a class="active" href="index.html">Home</a>
+        <a href="index.html">Home</a>
         <a href="calculator.html">Calculator</a>
         <a href="practice.html">Practice</a>
         <a href="resources.html">Resources</a>
+
     </div>
 
+    <!--Title of the section with a description-->
     <h1>Friction vs Gravity Calculator</h1>
     <br></br>
     <div id = "firstBox">
@@ -29,11 +32,13 @@
     </div>
     <br></br>
     <br></br>
+    <!--Image to visualize what the calculator calculates.-->
     <img src="CalcDiagram.png" alt="Photo of Calc Diagram" id="Diagram">
     <br></br>
     <br></br>
     <div id = "inputBox">
     <form>
+        <!--Labels to enter certain values-->
             <label for="mass">Enter mass (in kg): </label>
             <input type="text" id="mass" name="mass"></input>
             <br>
@@ -52,15 +57,12 @@
             <br>
 
             <input type="button" id="checkButton" value="Check Status" onclick="checkStatus()"></input>
-        
-            <!--
-            <input type="button" id="explanation" value="Explanation"></input>
-            -->
     </form>
     </div>
 
 <br>
 <br>
+<!--Optional Guide to acompany playing around with the calculator.-->
     <div id="Guide">
     <h3>During the Experiment:</h3>
     <ol>
@@ -78,6 +80,8 @@
     </ol>
     <h3>After Experiment answers: <strong>(Only open this if you've finished or are completely stuck)</strong></h3>
     <br>
+
+    <!--Originally hidden (unless this button is clicked), the div element with an id of Answer proivdes answers to the questions above.-->
     <input onclick = "answerReveal()" type="button" id="answers2" value="Reveal/Hide Answers" ></input>
     <div id="Answer">
                 <ul>

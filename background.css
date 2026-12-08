@@ -1,23 +1,33 @@
+/* Everything in the body will be "squished" inside by a value of 20 pixels
+*/
 body{
     padding: 20px;
 }
 
+/* All elements will have the font of Trebuchet MS. If a user does not have that font (e.g older computers), 
+the font to the right of the previous will be set as the font.
+*/
 *{
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
+/* All h1 texts will be centered in the div element that they are in
+*/
 h1{
      text-align: center;
 }
 
-
+/* All elements that have the class of photo1, will have a solid, curved, black border that's 4px. Also, the
+max width of the element will be 300px. 
+*/
 .photo1{
     border: 4px solid black;
     border-radius: 10px;
     max-width:300px;
 }
 
-/* Background color of the navigation bar will have a rgb of 18, 34, 63
+/* Background color of the navigation bar will have a rgb of 18, 34, 63. Overflow: hidden makes the div element
+wrap around the links. 
 */
 .topnav{
     overflow: hidden;
@@ -25,38 +35,50 @@ h1{
 }
 
 
-/* Everything is shifted to the left but the text is still centered. THe font size is 17px
+/* Every link of the navigation bar is lined up side by side with the float: left and are made block elements. The 
+text color of the links will be white and centered.
 */
 .topnav a{
-    float: left;
+    float:left;
     color: white;
     text-align: center;
+
+    /* The font size is 17px, there is an internal padding of 14px, and there are no text decorations.
+    */
     text-decoration: none;
     font-size: 17px;
     padding: 14px;
 }
 
-/* If hovered, changes in color happends
+/* If hovered, the color of the text and background changes
 */
 .topnav a:hover{
     background-color: rgb(37, 51, 77);
     color: white;
 }
 
-/* If clicked, these changes happen
+/* If clicked, the color of the text and background changes
 */
 .topnav a:active{
     background-color: rgb(58, 182, 213);
     color: black;
 }
 
+
+
+/* Originally hidden though, these are the styles of the revealAnswer div elements (with many properties explained above).
+*/
 #revealAnswer1{
     background-color: rgb(116, 166, 204);
     padding: 15px;
     max-width: 1000px;
-    display: block;
+    /* Margin acts as padding but outside the element.
+    */
     margin-bottom:20px;
     margin-top: 20px;
+
+    /* margin-left: auto + margin-right: auto centers the div element.
+    */
     margin-left: auto;
     margin-right: auto;
     border: 5px solid  rgb(0, 0, 0);
@@ -68,7 +90,6 @@ h1{
     background-color: rgb(116, 166, 204);
     padding: 15px;
     max-width: 1000px;
-    display: block;
     margin-bottom:20px;
     margin-top: 20px;
     margin-left: auto;
@@ -78,6 +99,9 @@ h1{
     text-align: center;
 }
 
+
+/* All the buttons have a width of 100px and padding of 5px.
+*/
 .answerButton{
     width: 100px;
     padding: 5px;

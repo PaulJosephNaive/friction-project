@@ -1,6 +1,7 @@
 <!--HTML Boilerplate sets the initial metadata-->
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,29 +10,40 @@
 </head>
 
 <body>
-    <div class = "topnav">
-        <a class="active" href="index.html">Home</a>
+    <!--Section for navigation bar which uses anchor elements to reach certain parts of the website-->
+    <div class="topnav">
+        <a href="index.html">Home</a>
         <a href="calculator.html">Calculator</a>
         <a href="practice.html">Practice</a>
         <a href="resources.html">Resources</a>
 
     </div>
+    <!--Section for the title of the page-->
     <h1>AP Physics 1: 2.7- Kinetic and Static Friction </h1>
-    <br></br>
-    <h2>What is Friction?</h2>
-    <ul>
-        <li>Friction is a <strong>force</strong> that acts between two
-            objects that are in contact with each other. Friction is a force
-            that always opposes or prevents motion.</li>
-        <li>Friction forces arise in the microscopic level. Every object has
-            little bumps (called microwelds). When the bumps on one surface
-            gets stuck against the bumps on another surface, friction occurs.
-        </li>
-    </ul>
-    <div class="Microwelds"></div>
-    <img src="Microwelds.png" alt="Microwelds" class="photo1">
-    </div>
 
+    <!--Line breaks to make the elements more spaced out.-->
+    <br></br>
+
+    <!--Section for the explanation of friction. It includes an unordered list, and an image.-->
+    <section>
+        <h2>What is Friction?</h2>
+        <ul>
+            <li>Friction is a <strong>force</strong> that acts between two
+                objects that are in contact with each other. Friction is a force
+                that always opposes or prevents motion.</li>
+            <li>Friction forces arise in the microscopic level. Every object has
+                little bumps (called microwelds). When the bumps on one surface
+                gets stuck against the bumps on another surface, friction occurs.
+            </li>
+        </ul>
+
+        <!--The div container of the image has a class of Microwelds which will be used for styling. -->
+        <div class="Microwelds"></div>
+        <img src="Microwelds.png" alt="Microwelds" class="photo1">
+        </div>
+    </section>
+
+    <!--Second section explains everything about static friction. It includes an image and an unordered list-->
     <h2>Static Friction</h2>
     <ul>
         <li>Static friction is the force that acts on an <strong>static object</strong> to prevent it from moving</li>
@@ -40,8 +52,10 @@
     </ul>
     <img src="StaticFriction.png" alt="A photo of Static friction" class="photo1">
     <ul>
+        <!--&mu; and &le; are used to get special characters-->
         <li>&mu;<sub>s</sub> refers to the coefficient of static friction (and is different per object).</li>
         <li>N refers to the normal force of the object (in a horizontal surface, it's opposite mg).</li>
+        <!--<sub></sub> tags create a subscript-->
         <li>The reason for the &le; symbol comes down to the fact that static friction will always push
             back with the same force an external force pushes it to <strong>prevent movement</strong>. It
             will continue pushing back with the same force until it reaches the maximum
@@ -50,6 +64,8 @@
         </li>
     </ul>
 
+
+    <!--Section which explains everything about kinetic friction which includes two unordered lists, and an image-->
     <h2>Kinetic Friction</h2>
     <ul>
         <li>Kinetic friction is a force that acts on a moving object in the opposite direction as its motion.</li>
@@ -74,46 +90,69 @@
         <li>F<sub>n</sub> refers to the normal force.</li>
     </ul>
 
-    <h2>Apply Your Knowledge</h2>
-    <form>
-    <fieldset>
-    <legend>Question 1: What is the main difference between static and kinetic friction?</legend>
-    <input type="radio" id="answer1A" name="question1" value="answer1A">
-    <label for="answer1A">Static friction prevents objects from moving, while kinetic friction acts on moving objects.</label>
-    <br></br>
-    <input type="radio" id="answer1B" name="question1" value="answer1B">
-    <label for="answer1B">Static friction is always greater than kinetic friction.</label>
-    <br></br>
-    <input type="radio" id="answer1C" name="question1" value="answer1C">
-    <label for="answer1C">Static friction adds friction to a kinetic object to stop it from moving while kinetic friction removes "staticness" to move it</label>
-    <br></br>
-    <input type="radio" id="answer1D" name="question1" value="answer1D">
-    <label for="answer1D">Static friction cannot act horizontally while kinetic can in the form of air resistance.</label>
-    <br></br>
-    <input class="answerButton" type="button" onclick="answer1()" value="Check Answer">
-    <div id="revealAnswer1"></div>
-    </fieldset>
+
+    <!--Section regarding simple mcq questions on the topic.-->
+    <section>
+        <h2>Apply Your Knowledge</h2>
+        <!--Form element wraps all elements in this page that receive or are related to receiving input-->
+        <form>
+            <!--The fieldset element groups sub-parts of the form together and creates a border-->
+            <fieldset>
+                <!--Title for the fieldset-->
+                <legend>Question 1: What is the main difference between static and kinetic friction?</legend>
+
+                <!--All input types are radio buttons which means only one radio button with the same name attribute
+                can be clicked at a time. The id will be used for the javascript, and the value is what groups all 
+                the radio elements together, and the value will contain information about which specific button is 
+                clicked (for javascript).-->
+                <input type="radio" id="answer1A" name="question1" value="answer1A">
+                <!--Labels provide the visible text content for each radio button.-->
+                <label for="answer1A">Static friction prevents objects from moving, while kinetic friction acts on
+                    moving objects.</label>
+                <br></br>
+                <input type="radio" id="answer1B" name="question1" value="answer1B">
+                <label for="answer1B">Static friction is always greater than kinetic friction.</label>
+                <br></br>
+                <input type="radio" id="answer1C" name="question1" value="answer1C">
+                <label for="answer1C">Static friction adds friction to a kinetic object to stop it from moving while
+                    kinetic friction removes "staticness" to move it</label>
+                <br></br>
+                <input type="radio" id="answer1D" name="question1" value="answer1D">
+                <label for="answer1D">Static friction cannot act horizontally while kinetic can in the form of air
+                    resistance.</label>
+                <br></br>
+
+                <!--When this specific button is clicked, answer1() is called.-->
+                <input class="answerButton" type="button" onclick="answer1()" value="Check Answer">
+
+                <!--Originally hidden div element which explains if you got the answer correct or wrong-->
+                <div id="revealAnswer1"></div>
+            </fieldset>
 
 
-    <br></br>
-    <fieldset>
-    <legend>Question 2: What occurs when the current static friction surpasses the threshold of F&mu;<sub>s</sub>N</legend>
-    <input type="radio" id="answer2A" name="question2" value="answer2A">
-    <label for="answer2A">The Microwelds break, and terminal kinetic friction is reached.</label>
-    <br></br>
-    <input type="radio" id="answer2B" name="question2" value="answer2B">
-    <label for="answer2B">The object will transition into a state of constant velocity</label>
-    <br></br>
-    <input type="radio" id="answer2C" name="question2" value="answer2C">
-    <label for="answer2C">The static friction will turn into kinetic friction</label>
-    <br></br>
-    <input type="radio" id="answer2D" name="question2" value="answer2D">
-    <label for="answer2D">Both A and C</label>
-    <br></br>
-    <input class="answerButton" type="button" onclick="answer2()" value="Check Answer"></button>
-    <div id="revealAnswer2"></div>
-    </fieldset>
-    </form>
+            <br></br>
+
+            <!--Second fieldset which is identical to the one above but with a different question and answer options.-->
+            <fieldset>
+                <legend>Question 2: What occurs when the current static friction surpasses the threshold of
+                    F&mu;<sub>s</sub>N</legend>
+                <input type="radio" id="answer2A" name="question2" value="answer2A">
+                <label for="answer2A">The Microwelds break, and terminal kinetic friction is reached.</label>
+                <br></br>
+                <input type="radio" id="answer2B" name="question2" value="answer2B">
+                <label for="answer2B">The object will transition into a state of constant velocity</label>
+                <br></br>
+                <input type="radio" id="answer2C" name="question2" value="answer2C">
+                <label for="answer2C">The static friction will turn into kinetic friction</label>
+                <br></br>
+                <input type="radio" id="answer2D" name="question2" value="answer2D">
+                <label for="answer2D">Both A and C</label>
+                <br></br>
+                <input class="answerButton" type="button" onclick="answer2()" value="Check Answer"></button>
+                <div id="revealAnswer2"></div>
+            </fieldset>
+        </form>
+    </section>
 
     <!--Linking of the HTML file to the javascript code with the fileName of index.js-->
     <script src="index.js"></script>
