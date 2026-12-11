@@ -1,7 +1,6 @@
 <!--HTML Boilerplate sets the initial metadata-->
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,8 +9,10 @@
 </head>
 
 <body>
+
     <!--Section for navigation bar which uses anchor elements to reach certain parts of the website-->
     <div class="topnav">
+        <!--href attribute gives the source of the different pages of the website.-->
         <a href="index.html">Home</a>
         <a href="calculator.html">Calculator</a>
         <a href="practice.html">Practice</a>
@@ -28,6 +29,7 @@
     <section>
         <h2>What is Friction?</h2>
         <ul>
+            <!--Strong element makes some certain texts bold.-->
             <li>Friction is a <strong>force</strong> that acts between two
                 objects that are in contact with each other. Friction is a force
                 that always opposes or prevents motion.</li>
@@ -39,6 +41,7 @@
 
         <!--The div container of the image has a class of Microwelds which will be used for styling. -->
         <div class="Microwelds"></div>
+        <!--alt provides accessibility information about the photo.-->
         <img src="Microwelds.png" alt="Microwelds" class="photo1">
         </div>
     </section>
@@ -53,6 +56,7 @@
     <img src="StaticFriction.png" alt="A photo of Static friction" class="photo1">
     <ul>
         <!--&mu; and &le; are used to get special characters-->
+        <!--<sub></sub> creates subscript text.-->
         <li>&mu;<sub>s</sub> refers to the coefficient of static friction (and is different per object).</li>
         <li>N refers to the normal force of the object (in a horizontal surface, it's opposite mg).</li>
         <!--<sub></sub> tags create a subscript-->
@@ -102,9 +106,8 @@
                 <legend>Question 1: What is the main difference between static and kinetic friction?</legend>
 
                 <!--All input types are radio buttons which means only one radio button with the same name attribute
-                can be clicked at a time. The id will be used for the javascript, and the value is what groups all 
-                the radio elements together, and the value will contain information about which specific button is 
-                clicked (for javascript).-->
+                can be clicked at a time. The id will be used for the javascript, and the value will contain information about
+                which specific button is clicked (for javascript).-->
                 <input type="radio" id="answer1A" name="question1" value="answer1A">
                 <!--Labels provide the visible text content for each radio button.-->
                 <label for="answer1A">Static friction prevents objects from moving, while kinetic friction acts on
@@ -148,7 +151,11 @@
                 <input type="radio" id="answer2D" name="question2" value="answer2D">
                 <label for="answer2D">Both A and C</label>
                 <br></br>
+
+                <!--When this specific button is clicked, answer2() is called.-->
                 <input class="answerButton" type="button" onclick="answer2()" value="Check Answer"></button>
+
+                <!--Originally hidden div element which explains if you got the answer correct or wrong-->
                 <div id="revealAnswer2"></div>
             </fieldset>
         </form>

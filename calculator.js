@@ -1,10 +1,13 @@
 //answer is the answer box which will state if something will fall or stay put.
-const answer = document.getElementById("Answer");
+const reveal = document.getElementById("answers2");
+
+const answer = document.getElementById("Answer")
 let answerStatus = 1;
 
-//When the page loads, the div element with ID of Answer will be hidden.
+//When the page loads, the div elements with ID of Answer and answers2 will be hidden.
 window.onload = function (){
 answer.style.display = "none";
+reveal.style.display="none"
 }
 
 /* When the button with the ID of answers2 is clicked, the program will assign whatever is in the input textboxes
@@ -68,12 +71,12 @@ else
 //This helps hide/reveal the answer everytime it's clicked
 function answerReveal(){
 if (answerStatus === 1){
-answer.style.display = ""; 
+reveal.style.display = ""; 
 answerStatus = 0;     
 }
 
 else{
-answer.style.display = "none";   
+reveal.style.display = "none";   
 answerStatus = 1;
 }
 }

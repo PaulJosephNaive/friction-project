@@ -16,9 +16,12 @@
         <a href="practice.html">Practice</a>
         <a href="resources.html">Resources</a>
     </div>
+
     <!--Title and Description of the Practice Page-->
     <section>
         <h1>Practice Problems</h1>
+
+        <!--Text is grouped in a div so there can be a background image-->
         <div class="firstBox">
             <p>After learning about the topic, and experimenting with the calculator, <strong>it's now time to check
                     your knowledge.</strong> For the 10 questions here,
@@ -36,14 +39,20 @@
         <div id="Easy">
             <h3>Easy Questions:</h3>
             <p>*Expect these questions to be significantly easier than AP Physics 1 MCQs</p>
+            <!--br elements go down a line-->
             <br>
             <br>
             <form>
                 <fieldset>
+                    <!--The input types are radio buttons which means only one radio button with the same name attribute
+                can be clicked at a time. The id will be used for the javascript, and the value will contain information about
+                which specific button is clicked (for javascript).-->
                     <legend>Question 1: A 10kg block on a rough horizontal surface is sitting at rest when an ideal
                         string starts pulling along the side. If the coefficient of
                         static friction is 0.43, what is the minimum force in Newtons, should the rope pull?</legend>
                     <input type="radio" id="answer1A" name="question1" value="answer1A">
+
+                    <!--Label to provide context on the radio buttons.-->
                     <label for="answer1A">0.44N</label>
                     <br></br>
                     <input type="radio" id="answer1B" name="question1" value="answer1B">
@@ -56,15 +65,17 @@
                     <input type="radio" id="answer1D" name="question1" value="answer1D">
                     <label for="answer1D">44N</label>
                     <br></br>
+
+                    <!--If the button is clicked, the function answer1() will run-->
                     <input class="button" id="button1" type="button" onclick="answer1()" value="Check Answer"></input>
                     <br>
                     <div id="revealAnswer1" class="checker"></div>
-                    <!--User can enter how long it took them to solve the question.-->
-                    <label for="answer1Speed">Enter time in seconds:</label>
-                    <input type="text" id="answer1Speed" name="answer1Speed">
+
                     </legend>
                 </fieldset>
 
+
+                <!--Questions 2 and 3 are also mcqs that have the same format as question 1-->
                 <fieldset>
                     <legend>Question 2: In scenario A, a flat stretch ball with a surface area of 25sqm slides down a
                         rough ramp. In scenario B, the same
@@ -90,8 +101,6 @@
                     <input class="button" id="button2" type="button" onclick="answer2()" value="Check Answer"></input>
                     <br>
                     <div id="revealAnswer2" class="checker"></div>
-                    <label for="answer2Speed">Enter time in seconds:</label>
-                    <input type="text" id="answer2Speed" name="answer2Speed">
                     </legend>
                 </fieldset>
 
@@ -117,8 +126,6 @@
                     <input class="button" id="button3" type="button" onclick="answer3()" value="Check Answer"></input>
                     <br>
                     <div id="revealAnswer3" class="checker"></div>
-                    <label for="answer3Speed">Enter time in seconds:</label>
-                    <input type="text" id="answer3Speed" name="answer3Speed">
                     </legend>
                 </fieldset>
             </form>
@@ -133,6 +140,8 @@
                 Questions. For increased difficulty, most questions will be <strong>free response</strong>.
             </p>
             <br>
+
+            <!--Anchor elements to provide the user a copy of the reference sheet.-->
             <p>It is highly encouraged to have a copy of your <strong><a
                         href="https://apcentral.collegeboard.org/media/pdf/ap-physics-1-equations-sheet.pdf"> AP Physics
                         reference sheet</a></strong>, as questions
@@ -143,7 +152,9 @@
             <img class="questionDiagrams" src="Medium1.png"
                 alt="Photo of a block sliding down an 40 degree incline thats 2m long">
             <form>
-                <!--This is the first of the free response questions. Unlike an MCQ, there is only one place (textbox) to enter your answer.-->
+
+                <!--This is the first of the free response questions. Everything is almsot the same as an MCQ, but there is only one
+                answer element which the user can enter their answer.-->
                 <fieldset>
                     <legend>Question 4: In Scenario A, the block is 3kg, and &mu;<sub>k</sub> is 0.2. Determine the
                         acceleration
@@ -152,13 +163,13 @@
                     <label for="question4">Enter Acceleration:</label>
                     <input type="text" id="question4" name="question4"></input>
                     <br>
-                    <label for="answer4Speed">Enter time in seconds:</label>
-                    <input type="text" id="answer4Speed" name="answer4Speed">
                     <br>
                     <input class="button" id="button4" type="button" onclick="answer4()" value="Check Answer"></input>
                     <br>
                     <div id="revealAnswer4" class="checker"></div>
                 </fieldset>
+
+                <!--Questions 5 & 6 are FRQs as well-->
                 <fieldset>
                     <legend>Question 5: Using Question 4, calculate the speed of the block at the bottom of the
                         incline</strong>)</legend>
@@ -166,8 +177,6 @@
                     <label for="question5">Enter Speed:</label>
                     <input type="text" id="question5" name="question5"></input>
                     <br>
-                    <label for="answer5Speed">Enter time in seconds:</label>
-                    <input type="text" id="answer5Speed" name="answer5Speed">
                     <br>
                     <input class="button" id="button5" type="button" onclick="answer5()" value="Check Answer"></input>
                     <br>
@@ -180,13 +189,13 @@
                     <label for="question6">Enter Acceleration:</label>
                     <input type="text" id="question6" name="question6"></input>
                     <br>
-                    <label for="answer6Speed">Enter time in seconds:</label>
-                    <input type="text" id="answer6Speed" name="answer6Speed">
                     <br>
                     <input class="button" id="button6" type="button" onclick="answer6()" value="Check Answer"></input>
                     <br>
                     <div id="revealAnswer6" class="checker"></div>
                 </fieldset>
+
+                <!---->
                 <fieldset>
                     <legend>Question 7: In Scenario C, everything else stays the same as <strong>Scenario A</strong>,
                         but the ramp is twice as long. What is the ratio of the speed from Scenario A and Scenario C.
@@ -207,8 +216,6 @@
                     <input class="button" id="button7" type="button" onclick="answer7()" value="Check Answer"></input>
                     <br>
                     <div id="revealAnswer7" class="checker"></div>
-                    <label for="answer7Speed">Enter time in seconds:</label>
-                    <input type="text" id="answer7Speed" name="answer7Speed">
 
                 </fieldset>
                 <br><br>
@@ -224,8 +231,6 @@
                     <label for="question8">Enter Acceleration:</label>
                     <input type="text" id="question8" name="question8"></input>
                     <br>
-                    <label for="answer9Speed">Enter time in seconds:</label>
-                    <input type="text" id="answer8Speed" name="answer8Speed">
                     <br>
                     <input class="button" id="button8" type="button" onclick="answer8()" value="Check Answer"></input>
                     <br>
@@ -239,8 +244,6 @@
                     <label for="question9">Enter &mu;<sub>s</sub>:</label>
                     <input type="text" id="question9" name="question9"></input>
                     <br>
-                    <label for="answer9Speed">Enter time in seconds:</label>
-                    <input type="text" id="answer9Speed" name="answer9Speed">
                     <br>
                     <input class="button" id="button9" type="button" onclick="answer9()" value="Check Answer"></input>
                     <br>
@@ -250,7 +253,7 @@
         </div>
     </section>
 
-    <!--Challenging Questions-->
+    <!--Challenging Questions *are all FRQs.-->
     <section>
         <div id="hard">
             <h3>Hard Questions:</h3>
@@ -265,35 +268,34 @@
 
             <br>
             <form>
-            <fieldset>
-                <legend>Question 10: Calculate the magnitude of the applied force needed to maintain an acceleration of
-                    0.5 m / s^2</legend>
-                <br>
-                <label for="question10">Enter force in Newtons rounded to 3 significant figures:<sub>s</sub>:</label>
-                <input type="text" id="question10" name="question10"></input>
-                <br>
-                <label for="answer10Speed">Enter time in seconds:</label>
-                <input type="text" id="answer10Speed" name="answer10Speed">
-                <br>
-                <input class="button" id="button10" type="button" onclick="answer10()" value="Check Answer"></input>
-                <br>
-                <div id="revealAnswer10" class="checker"></div>
-            </fieldset>
+                <fieldset>
+                    <legend>Question 10: Calculate the magnitude of the applied force needed to maintain an acceleration
+                        of
+                        0.5 m / s^2</legend>
+                    <br>
+                    <label for="question10">Enter force in Newtons rounded to 3 significant
+                        figures:<sub>s</sub>:</label>
+                    <input type="text" id="question10" name="question10"></input>
+                    <br>
+                    <br>
+                    <input class="button" id="button10" type="button" onclick="answer10()" value="Check Answer"></input>
+                    <br>
+                    <div id="revealAnswer10" class="checker"></div>
+                </fieldset>
 
-            <fieldset>
-                <legend>Question 11: Calculate the minimum coefficient of static friction needed to prevent the 3kg from
-                    slipping.</legend>
-                <br>
-                <label for="question11">Enter coefficient of static friction:</label>
-                <input type="text" id="question11" name="question11"></input>
-                <br>
-                <label for="answer11Speed">Enter time in seconds:</label>
-                <input type="text" id="answer11Speed" name="answer11Speed">
-                <br>
-                <input class="button" id="button11" type="button" onclick="answer11()" value="Check Answer"></input>
-                <br>
-                <div id="revealAnswer11" class="checker"></div>
-            </fieldset>
+                <fieldset>
+                    <legend>Question 11: Calculate the minimum coefficient of static friction needed to prevent the 3kg
+                        from
+                        slipping.</legend>
+                    <br>
+                    <label for="question11">Enter coefficient of static friction:</label>
+                    <input type="text" id="question11" name="question11"></input>
+                    <br>
+                    <br>
+                    <input class="button" id="button11" type="button" onclick="answer11()" value="Check Answer"></input>
+                    <br>
+                    <div id="revealAnswer11" class="checker"></div>
+                </fieldset>
             </form>
         </div>
     </section>
@@ -306,11 +308,16 @@
         <div class="firstBox">
             <p>After completing all the questions, this insights section will give feedback according to your
                 performance from the practice questions. <strong>Please make sure
-                    that you have completed and filled out every text box before utilizing this.
+                    that you have entered how long it took you in seconds to solve the practice problems below.
+                    <br>
                 </strong> Pressing the generate report button will comment on your strengths, the question types you are
                 most experienced with, and specific
                 ways you can improve on.</p>
             <br>
+            <label for="answerFinalSpeed">Enter time in seconds it took you to complete the section: </label>
+            <input type="text" id="answerFinalSpeed" name="answerFinalSpeed">
+            <br>
+            <!--Pressing button adds text content (through javascript to the insights div) and makes it visible.  -->
             <input class="button" type="button" onclick="report()" value="Generate Report"></input>
 
         </div>

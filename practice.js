@@ -337,21 +337,9 @@ function answer11(){
 }
 
 function report(){
-//Getting the times of all the answerSpeed textboxes.
-let time1 = parseFloat(document.getElementById("answer1Speed").value);
-let time2 = parseFloat(document.getElementById("answer2Speed").value);
-let time3 = parseFloat(document.getElementById("answer3Speed").value);
-let time4 = parseFloat(document.getElementById("answer4Speed").value);
-let time5 = parseFloat(document.getElementById("answer5Speed").value);
-let time6 = parseFloat(document.getElementById("answer6Speed").value);
-let time7 = parseFloat(document.getElementById("answer7Speed").value);
-let time8 = parseFloat(document.getElementById("answer8Speed").value);
-let time9 = parseFloat(document.getElementById("answer9Speed").value);
-let time10 = parseFloat(document.getElementById("answer10Speed").value);
-let time11 = parseFloat(document.getElementById("answer11Speed").value);
 
-//totalTime is all the times added together.
-let totalTime = time1 + time2 + time3 + time4 + time5 + time6 + time7 + time8 + time9 + time10 + time11;
+//totalTime is the time entered in seconds regarding the answerSpeed textboxes.
+let totalTime = parseFloat(document.getElementById("answerFinalSpeed").value);
 
 //score is equal to all the status variables added.
 let score = status1 + status2 + status3 + status4 + status5 + status6 + status7 + status8 + status9 + status10 + status11;
